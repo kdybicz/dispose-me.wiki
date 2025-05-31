@@ -23,5 +23,8 @@ This is just a glimpse of the UI to give you a bit of an inside look at how it l
 ### Rich text email preview
 ![Rich email preview page](https://github.com/kdybicz/dispose-me/raw/master/docs/img/Layout-07.png)
 
+### Email with attachments preview
+![Email with attachments preview page](https://github.com/kdybicz/dispose-me/raw/master/docs/img/Layout-08.png)
+
 ### Latest email preview
-![Latest email preview page](https://github.com/kdybicz/dispose-me/raw/master/docs/img/Layout-08.png)
+![Latest email preview page](https://github.com/kdybicz/dispose-me/raw/master/docs/img/Layout-09.png)
